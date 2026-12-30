@@ -1,0 +1,7 @@
+# Default rules, minus test fixtures from a third-party Ansible collection that
+# was committed once and later removed. They are not our secrets.
+[extend]
+useDefault = true
+
+[[allowlists]]
+paths = ['''^Backup/Fedora/collections/ansible_collections/''']
